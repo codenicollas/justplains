@@ -1,0 +1,9 @@
+name: just-plains
+version: ${version}
+main: com.codenicollas.justplains.JustPlainsPlugin
+
+author: codenicollas
+description: A simple plugin to transform all biomes into plains.
+website: https://github.com/codenicollas
+
+load: STARTUP
